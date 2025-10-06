@@ -1,0 +1,2 @@
+/Users/apple/Ai Projects/Gemini Chat Bot/android/app/.cxx/Debug/u3r5d4m2/x86_64/CMakeFiles/edit_cache.dir
+/Users/apple/Ai Projects/Gemini Chat Bot/android/app/.cxx/Debug/u3r5d4m2/x86_64/CMakeFiles/rebuild_cache.dir

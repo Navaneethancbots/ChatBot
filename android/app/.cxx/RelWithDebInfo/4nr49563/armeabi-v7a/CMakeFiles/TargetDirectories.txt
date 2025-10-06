@@ -1,0 +1,2 @@
+/Users/apple/Ai Projects/Gemini Chat Bot/android/app/.cxx/RelWithDebInfo/4nr49563/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/apple/Ai Projects/Gemini Chat Bot/android/app/.cxx/RelWithDebInfo/4nr49563/armeabi-v7a/CMakeFiles/rebuild_cache.dir

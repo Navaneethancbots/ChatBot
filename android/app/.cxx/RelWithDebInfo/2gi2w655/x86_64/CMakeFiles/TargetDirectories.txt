@@ -1,0 +1,2 @@
+/Users/apple/Ai project/android/app/.cxx/RelWithDebInfo/2gi2w655/x86_64/CMakeFiles/edit_cache.dir
+/Users/apple/Ai project/android/app/.cxx/RelWithDebInfo/2gi2w655/x86_64/CMakeFiles/rebuild_cache.dir
